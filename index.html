@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Personal portfolio of Hafizh Pebrian, Data Analyst.">
+  <title>Hafizh Pebrian — Data Analyst</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Hafizh Pebrian home">HP<span>.</span></a>
+      <div class="nav-links">
+        <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#education" data-i18n="navEducation">Education</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="icon-button" id="languageToggle" type="button" aria-label="Switch language">ID</button>
+        <button class="icon-button theme-toggle" id="themeToggle" type="button" aria-label="Switch color theme">
+          <span class="theme-icon" aria-hidden="true">☾</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="eyebrow">PERSONAL PORTFOLIO</p>
+        <h1>Hafizh<br><span>Pebrian.</span></h1>
+        <p class="role" data-i18n="role">Data Analyst</p>
+        <p class="location"><span class="location-dot" aria-hidden="true"></span>Palembang, Indonesia</p>
+        <div class="hero-actions">
+          <a class="button button-outline" href="#contact" data-i18n="contactCta">Get in touch</a>
+          <a class="text-link" href="#about" data-i18n="discover">Discover more <span aria-hidden="true">↘</span></a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Hafizh Pebrian monogram">
+        <div class="visual-frame">
+          <div class="visual-orbit orbit-one"></div>
+          <div class="visual-orbit orbit-two"></div>
+          <div class="monogram">HP<span>.</span></div>
+          <span class="visual-caption">HAFIZH PEBRIAN</span>
+        </div>
+        <span class="visual-index">01 / 03</span>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="aboutEyebrow">INTRODUCTION</p>
+        <h2 data-i18n="aboutTitle">About <span>me</span></h2>
+      </div>
+      <article class="info-card about-card">
+        <p data-i18n="aboutText">I am Hafizh Pebrian, a Data Analyst based in Palembang, Indonesia.</p>
+      </article>
+    </section>
+
+    <section class="section container" id="education">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="educationEyebrow">BACKGROUND</p>
+        <h2 data-i18n="educationTitle">Education</h2>
+      </div>
+      <article class="info-card education-card">
+        <div class="education-topline">
+          <span class="card-kicker" data-i18n="degreeLabel">FIELD OF STUDY</span>
+          <span class="period">2022 — 2026</span>
+        </div>
+        <h3 data-i18n="degree">Informatics</h3>
+        <p class="institution">Universitas Multi Data Palembang</p>
+      </article>
+    </section>
+
+    <section class="section container contact-section" id="contact">
+      <div class="contact-panel">
+        <div>
+          <p class="eyebrow" data-i18n="contactEyebrow">LET'S CONNECT</p>
+          <h2 data-i18n="contactTitle">Have a conversation<span>.</span></h2>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:hafizh.pebrian99@gmail.com">hafizh.pebrian99@gmail.com <span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/hafizh-pebrian" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <span>© <span id="year"></span> Hafizh Pebrian</span>
+    <span data-i18n="footerText">Personal portfolio</span>
+  </footer>
+</body>
+</html>
